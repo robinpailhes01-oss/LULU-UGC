@@ -1,0 +1,35 @@
+# Inspirations — sites d'agences photo / shooting (pour le site June)
+
+Recherche faite le 6 décembre 2026 avec treg (recherche web + lecture des classements Awwwards et des
+listes 2026 d'agences photo hôtellerie / restauration), puis capture d'écran de 30 sites candidats.
+Coût total treg : environ 0,004 $.
+
+Les captures sont dans `docs/inspirations-agences/`.
+
+## La sélection (11 sites)
+
+| # | Site | Ce qui est fort | À piquer pour June |
+|---|------|-----------------|--------------------|
+| 1 | [Billy Boy Studio](https://www.billyboy.studio/hospitality) | Exactement notre métier : photo, vidéo, social pour restos, bars, hôtels. Page très propre, gros titre, filtres. | Les filtres « Tout / Photo / Vidéo / Social » sur le portfolio, une page Tarifs visible dans le menu. |
+| 2 | [Bartholomew Studio](https://bartholomewstudio.com/) | Pas de texte en haut : une mosaïque de photos food & drinks, c'est le travail qui parle. | Une ouverture en mosaïque d'images (le contenu est le héros). |
+| 3 | [Cassandra Photography](https://www.cassie.work/hospitality) | Très haut de gamme : fond matière, menu en 3 mots centrés (Intérieurs, Hospitalité, Commercial). | Un menu d'entrée par type de lieu (Restaurants / Hôtels / Insolites / Activités). |
+| 4 | [Citizen North](https://citizennorth.co/) | Photo d'hôtel plein écran, logo et menu minimalistes. | Une grande photo de lieu en pleine largeur, menu réduit à 3 liens. |
+| 5 | [Studios 45](https://www.studios45.com/) | En français, fond crème, titre « L'agence créative qui donne *faim* à vos marques » avec un mot en couleur. Carte projet avec un résultat chiffré. | Le mot-clé souligné en couleur dans le titre, les cartes projet avec un résultat. |
+| 6 | [HOSPO Creative](https://hospocreative.com/) | Titre éditorial en serif, collage de photos à droite, ton très clair sur le bénéfice client. | Mise en page titre à gauche / collage photos à droite. |
+| 7 | [Honorée](https://honoree.fr/) | Agence française hôtellerie & gastronomie, serif élégant, photos en diptyque. | Le diptyque photo et la sobriété du texte. |
+| 8 | [Studio 49](https://www.studio-49.com/) | Très affirmé : fond sombre, typo géante, main en 3D. Spécialiste hôtellerie & tourisme. | Une section « signature » forte, à doser. |
+| 9 | [Kezacréation](https://www.kezacreation.com/) | Français, très doux : crème, italique fin, menu flottant arrondi. | Le menu flottant arrondi et la douceur des tons. |
+| 10 | [Spot Content Studio](https://spot.studio/) | Ouverture animée en noir, effet « studio techno ». | Seulement l'idée d'une ouverture animée courte. |
+| 11 | [soona](https://soona.co/) | Plateforme de shooting à la demande, très claire sur l'offre (photos, vidéos, UGC). | La clarté de l'offre en étiquettes (Photo, Vidéo, UGC…). |
+
+## Écartés (vus mais moins pertinents)
+
+Sites trop « catalogue e-commerce » ou datés : Avenue3, Gray Box, Kronus, Hyperblack, The Line, RARE LA,
+Spillover, Big Wave, Alias, Hawkins Co., Summerside, Toast, Reveal, Studio-27, Coco Creative Studio,
+Digital Love, Greg Ceo, pechschwarz, Cuetone.
+
+## Piste de mix (à valider avec Robin)
+
+Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en couleur (Studios 45)
++ entrée par type de lieu (Cassandra) + portfolio filtrable Photo / Vidéo / Social (Billy Boy)
++ fond crème et douceur (Kezacréation), le tout en gardant les couleurs et polices de June.
