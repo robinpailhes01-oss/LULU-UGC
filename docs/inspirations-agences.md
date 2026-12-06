@@ -33,3 +33,12 @@ Digital Love, Greg Ceo, pechschwarz, Cuetone.
 Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en couleur (Studios 45)
 + entrée par type de lieu (Cassandra) + portfolio filtrable Photo / Vidéo / Social (Billy Boy)
 + fond crème et douceur (Kezacréation), le tout en gardant les couleurs et polices de June.
+
+## Thème retenu
+
+- 2026-12-06 — Robin donne le thème : le logo June (fond cuir brun foncé, lettres crème, étoile ✦,
+  « CONTENT STUDIO » espacé). Raison : le site doit ressembler à la marque. Référence :
+  `docs/brand/logo-june-reference.jpg`.
+- Maquette du mix dans ce thème : `previews/june-mix-cuir.html` (ouvrir dans un navigateur).
+- À trancher : la police des titres. La maquette utilise Bodoni Moda (proche du logo), alors que
+  `design-direction` prévoit Fraunces. Rien n'est changé dans le vrai site tant que Robin n'a pas choisi.

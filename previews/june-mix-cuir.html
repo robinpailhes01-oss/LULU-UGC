@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>June · Faire ressentir l'expérience avant même de l'avoir vécue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Thème « cuir » tiré du logo June : brun cuir, crème, étoile ✦ */
+:root{
+  --cuir:#3A2D25; --cuir-deep:#2B231D; --cuir-soft:#4A3A2F;
+  --creme:#F5EDE0; --creme-muted:#C9B9A4; --honey:#D89B4E;
+  --line:rgba(245,237,224,.14); --line-strong:rgba(245,237,224,.3);
+  --serif:"Bodoni Moda", Didot, "Times New Roman", serif;
+  --sans:Manrope, system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cuir-deep);color:var(--creme);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+/* grain de cuir, discret */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background:
+   radial-gradient(1200px 700px at 20% 0%, rgba(90,68,54,.55), transparent 60%),
+   radial-gradient(900px 600px at 90% 40%, rgba(70,52,41,.5), transparent 60%),
+   url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .35 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");}
+main,header,footer{position:relative;z-index:1}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--creme-muted)}
+.star{color:var(--creme);font-family:var(--serif)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--creme);color:var(--cuir-deep);text-decoration:none;font-weight:600;font-size:15px;padding:15px 28px;border-radius:100px;transition:transform .2s, background .2s}
+.btn:hover{transform:translateY(-2px);background:#fff}
+.btn:focus-visible,.chip:focus-visible,.lieu:focus-visible{outline:2px solid var(--honey);outline-offset:3px}
+
+/* En-tête : menu flottant arrondi (idée Kezacréation) */
+header{position:sticky;top:16px;z-index:20;padding:0 20px}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding:10px 12px 10px 26px;border:1px solid var(--line);border-radius:100px;
+  background:rgba(43,35,29,.72);backdrop-filter:blur(14px)}
+.logo{text-decoration:none;display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo b{font-family:var(--serif);font-weight:400;font-size:28px;letter-spacing:.02em}
+.logo b span{font-size:.55em;vertical-align:.45em;margin-left:2px}
+.logo small{font-size:7.5px;letter-spacing:.42em;margin-top:3px;color:var(--creme-muted);padding-left:.42em}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:14px}
+.nav ul a{text-decoration:none;color:var(--creme-muted)}
+.nav ul a:hover{color:var(--creme)}
+.nav .btn{padding:11px 22px;font-size:14px}
+
+/* Hero : titre à gauche + mosaïque photo (Bartholomew + HOSPO) */
+.hero{padding:70px 0 90px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,1.3rem + 3.6vw,4.6rem);line-height:1.04;letter-spacing:-.015em;margin:22px 0 26px}
+h1 em,h2 em{font-style:italic;color:var(--honey)}
+.lede{color:var(--creme-muted);max-width:30em;font-size:18px}
+.for{margin-top:18px;font-size:14px;color:var(--creme-muted);border-left:1px solid var(--line-strong);padding-left:14px}
+.cta-row{margin-top:34px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.cta-row p{font-size:13px;color:var(--creme-muted)}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:92px;gap:12px}
+.mosaic figure{overflow:hidden;border-radius:18px;position:relative;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.mosaic figure:hover img{transform:scale(1.05)}
+.m1{grid-column:1/4;grid-row:1/5}
+.m2{grid-column:4/7;grid-row:1/3}
+.m3{grid-column:4/6;grid-row:3/6}
+.m4{grid-column:6/7;grid-row:3/5}
+.m5{grid-column:1/4;grid-row:5/7}
+.m6{grid-column:4/7;grid-row:6/7}
+.tag{position:absolute;left:10px;bottom:10px;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(43,35,29,.7);backdrop-filter:blur(6px);padding:6px 10px;border-radius:100px}
+
+/* Entrée par type de lieu (idée Cassandra) */
+.lieux{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0;text-align:center}
+.lieux-list{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 44px;margin-top:26px}
+.lieu{font-family:var(--serif);font-size:clamp(2rem,1.2rem + 2.6vw,3.6rem);text-decoration:none;color:var(--creme-muted);transition:color .3s;position:relative}
+.lieu:hover{color:var(--creme)}
+.lieu:not(:last-child)::after{content:"✦";font-size:.35em;position:absolute;right:-30px;top:.9em;color:var(--honey)}
+
+/* Portfolio filtrable (idée Billy Boy) */
+.work{padding:100px 0}
+.work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:38px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,1.1rem + 2.6vw,3.4rem);line-height:1.08;letter-spacing:-.01em;max-width:16em}
+.chips{display:flex;gap:8px}
+.chip{font:600 13px var(--sans);color:var(--creme);background:transparent;border:1px solid var(--line-strong);padding:9px 18px;border-radius:100px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--creme);color:var(--cuir-deep);border-color:var(--creme)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;grid-auto-flow:dense}
+.card{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--cuir-soft);transition:opacity .4s}
+.card.reel{aspect-ratio:auto;grid-row:span 2}
+.card img{width:100%;height:100%;object-fit:cover}
+.card .tag{bottom:12px;left:12px}
+.card.hide{display:none}
+.play{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;background:rgba(245,237,224,.9);color:var(--cuir-deep);display:grid;place-items:center;font-size:12px}
+
+/* Ce que vous recevez + prix (fond crème pour rythmer) */
+.offer{background:var(--creme);color:var(--cuir-deep);padding:110px 0;border-radius:36px 36px 0 0}
+.offer .eyebrow{color:#7a6756}
+.offer-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;margin-top:40px}
+.offer ul{list-style:none}
+.offer li{padding:18px 0;border-bottom:1px solid rgba(43,35,29,.14);display:grid;grid-template-columns:26px 1fr;gap:6px;color:#5d4c3f}
+.offer li::before{content:"✦";color:#8B5E34;font-family:var(--serif)}
+.offer li b{color:var(--cuir-deep);font-weight:600}
+.price{background:var(--cuir);color:var(--creme);border-radius:26px;padding:40px;align-self:start;position:sticky;top:110px}
+.price .eyebrow{color:var(--creme-muted)}
+.price .amount{font-family:var(--serif);font-size:4.2rem;line-height:1;margin:16px 0 4px}
+.price .amount small{font-size:1.1rem;font-family:var(--sans);color:var(--creme-muted)}
+.price p{color:var(--creme-muted);font-size:15px;margin:14px 0 28px}
+.chute{font-family:var(--serif);font-style:italic;font-size:1.6rem;margin-top:34px;color:#8B5E34}
+
+footer{background:var(--creme);color:#7a6756;padding:30px 0 40px;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;border-top:1px solid rgba(43,35,29,.14);padding-top:24px}
+
+/* Note de maquette */
+.note{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--honey);color:var(--cuir-deep);font-size:12px;font-weight:600;padding:8px 14px;border-radius:100px}
+
+@media (max-width:900px){
+  .hero-grid,.offer-grid{grid-template-columns:1fr}
+  .nav ul{display:none}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .mosaic{grid-auto-rows:64px}
+  .price{position:static}
+  .lieu:not(:last-child)::after{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Principale">
+    <a class="logo" href="#" aria-label="June Content Studio">
+      <b>JUNE<span>✦</span></b><small>CONTENT STUDIO</small>
+    </a>
+    <ul>
+      <li><a href="#lieux">Lieux</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#offre">L'offre</a></li>
+    </ul>
+    <a class="btn" href="#contact">Réserver un appel</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Content Experience <span class="star">✦</span> Occitanie</p>
+        <h1>Faire ressentir l'expérience <em>avant même</em> de l'avoir vécue.</h1>
+        <p class="lede">Je viens vivre chez vous ce que vos clients vivent. Quinze jours plus tard, vous avez de quoi le montrer : des reels, des photos, des stories, et votre annonce dans le bon ordre. Vous avez juste à poster.</p>
+        <p class="for">Pour les villas, maisons d'hôtes, gîtes et chalets dont le propriétaire fait déjà tout lui-même.</p>
+        <div class="cta-row">
+          <a class="btn" href="#contact">Réserver un appel <span aria-hidden="true">→</span></a>
+          <p>490 € TTC, tout compris. Sans engagement.</p>
+        </div>
+      </div>
+      <div class="mosaic" aria-label="Extraits de shootings">
+        <figure class="m1"><img src="../public/realisations/shooting-hotel-piscine-ext.jpg" alt="Piscine extérieure d'un hôtel, en fin de journée"><span class="tag">Photo</span></figure>
+        <figure class="m2"><img src="../public/realisations/gite-abric-cevennes.jpg" alt="Gîte dans les Cévennes"><span class="tag">Gîte</span></figure>
+        <figure class="m3"><img src="../public/realisations/shooting-hotel-couple-terrasse.jpg" alt="Couple sur une terrasse d'hôtel"><span class="tag">Reel</span></figure>
+        <figure class="m4"><img src="../public/realisations/shooting-hotel-balcon-fleuri.jpg" alt="Balcon fleuri"></figure>
+        <figure class="m5"><img src="../public/realisations/una-mas-carnon.jpg" alt="Una Mas, Carnon"></figure>
+        <figure class="m6"><img src="../public/realisations/harmonie-yacht.jpg" alt="Yacht Harmonie au port"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="lieux" id="lieux">
+    <div class="wrap">
+      <p class="eyebrow">Votre lieu</p>
+      <div class="lieux-list">
+        <a class="lieu" href="#realisations">Villas</a>
+        <a class="lieu" href="#realisations">Maisons d'hôtes</a>
+        <a class="lieu" href="#realisations">Gîtes</a>
+        <a class="lieu" href="#realisations">Chalets</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="realisations">
+    <div class="wrap">
+      <div class="work-head">
+        <div>
+          <p class="eyebrow">Réalisations</p>
+          <h2 style="margin-top:14px">Vrai, <em>en mieux.</em></h2>
+        </div>
+        <div class="chips" role="group" aria-label="Filtrer">
+          <button class="chip" aria-pressed="true" data-f="all">Tout</button>
+          <button class="chip" aria-pressed="false" data-f="photo">Photos</button>
+          <button class="chip" aria-pressed="false" data-f="reel">Reels</button>
+          <button class="chip" aria-pressed="false" data-f="story">Stories</button>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card reel" data-t="reel"><img src="../public/realisations/shooting-hotel-moment-a-deux.jpg" alt="Moment à deux à l'hôtel"><span class="play" aria-hidden="true">▶</span><span class="tag">Reel · Hôtel</span></div>
+        <div class="card" data-t="photo"><img src="../public/realisations/shooting-hotel-chambre.jpg" alt="Chambre d'hôtel"><span class="tag">Photo · Chambre</span></div>
+        <div class="card" data-t="photo"><img src="../public/realisations/shooting-hotel-jardins-vue.jpg" alt="Jardins avec vue"><span class="tag">Photo · Jardins</span></div>
+        <div class="card reel" data-t="reel"><img src="../public/realisations/harmonie-yacht-shooting.jpg" alt="Shooting à bord d'un yacht"><span class="play" aria-hidden="true">▶</span><span class="tag">Reel · Yacht</span></div>
+        <div class="card" data-t="story"><img src="../public/realisations/ugc-hotel.jpg" alt="Story à l'hôtel"><span class="tag">Story</span></div>
+        <div class="card" data-t="photo"><img src="../public/realisations/shooting-hotel-terrasse.jpg" alt="Terrasse d'hôtel"><span class="tag">Photo · Terrasse</span></div>
+        <div class="card" data-t="story"><img src="../public/realisations/ugc-bateau.jpg" alt="Story en bateau"><span class="tag">Story</span></div>
+        <div class="card" data-t="photo"><img src="../public/realisations/shooting-hotel-piscine.jpg" alt="Piscine"><span class="tag">Photo · Piscine</span></div>
+        <div class="card" data-t="photo"><img src="../public/realisations/shooting-hotel-jardins.jpg" alt="Jardins de l'hôtel"><span class="tag">Photo · Jardins</span></div>
+        <div class="card" data-t="photo"><img src="../public/realisations/shooting-hotel-balcon.jpg" alt="Balcon de l'hôtel"><span class="tag">Photo · Balcon</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="offer" id="offre">
+    <div class="wrap">
+      <p class="eyebrow">Ce que vous recevez</p>
+      <h2 style="margin-top:14px">Sous 14 jours, tout est chez vous. <em style="color:#8B5E34">Prêt à publier.</em></h2>
+      <div class="offer-grid">
+        <div>
+          <ul>
+            <li><span><b>Votre annonce dans le bon ordre.</b> Vingt photos classées, photo de couverture désignée, déjà aux bons formats.</span></li>
+            <li><span><b>Des reels.</b> La visite que vos futurs clients aimeraient faire avant de payer. Vous n'y apparaissez pas.</span></li>
+            <li><span><b>Des photos qui ressemblent vraiment à votre lieu</b>, rangées par canal : Airbnb, Booking, Google, Instagram, votre site.</span></li>
+            <li><span><b>Des stories</b> prêtes à poster.</span></li>
+            <li><span><b>Le Content Board.</b> Quoi poster, dans quel ordre, sur 30 jours, avec dix légendes écrites dans le ton du lieu.</span></li>
+            <li><span><b>Vos droits.</b> Tous canaux, sans limite de durée. Ce sont vos images, pas celles d'une plateforme.</span></li>
+            <li><span><b>La lecture à 30 et 90 jours.</b> On regarde ensemble ce qui a bougé sur les vues et les clics de votre annonce. Vous saurez.</span></li>
+          </ul>
+          <p class="chute">Rien à monter, rien à écrire. Vous avez juste à poster.</p>
+        </div>
+        <aside class="price" id="contact">
+          <p class="eyebrow">Content Experience</p>
+          <p class="amount">490 € <small>TTC</small></p>
+          <p>Tout compris. Sans engagement, rien à payer chaque mois. Si votre nuit est à 150 €, c'est le prix de trois nuits. Pour une saison de contenus.</p>
+          <a class="btn" href="#contact">Réserver un appel <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>June ✦ Creative Content Partner · Hospitality · Tourisme · Expériences</span><span>Mentions légales</span></div>
+</footer>
+
+<span class="note">Maquette · thème cuir</span>
+
+<script>
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));
+  const f=c.dataset.f;
+  document.querySelectorAll('.card').forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.t!==f));
+}));
+</script>
+</body>
+</html>
