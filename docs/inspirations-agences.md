@@ -42,3 +42,5 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
 - Maquette du mix dans ce thème : `previews/june-mix-cuir.html` (ouvrir dans un navigateur).
 - À trancher : la police des titres. La maquette utilise Bodoni Moda (proche du logo), alors que
   `design-direction` prévoit Fraunces. Rien n'est changé dans le vrai site tant que Robin n'a pas choisi.
+- 2026-12-06 — Robin refuse Bodoni Moda (« j'aime pas du tout la police »). Quatre autres polices lui sont
+  proposées pour choisir : `docs/inspirations-agences/choix-polices.jpg`.
