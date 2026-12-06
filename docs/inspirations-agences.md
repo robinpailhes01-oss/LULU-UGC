@@ -44,3 +44,7 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
   `design-direction` prévoit Fraunces. Rien n'est changé dans le vrai site tant que Robin n'a pas choisi.
 - 2026-12-06 — Robin refuse Bodoni Moda (« j'aime pas du tout la police »). Quatre autres polices lui sont
   proposées pour choisir : `docs/inspirations-agences/choix-polices.jpg`.
+- 2026-12-06 — Robin choisit **Newsreader** (option C) pour les titres. Raison : classique, façon
+  magazine, très lisible. Appliquée à la maquette `previews/june-mix-cuir.html`. Le vrai site et la
+  direction artistique (`design-direction`, `DESIGN.md`, qui disent encore Fraunces) ne sont pas encore
+  mis à jour : en attente de son feu vert.

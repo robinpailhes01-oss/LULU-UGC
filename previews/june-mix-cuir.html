@@ -6,14 +6,14 @@
 <title>June · Faire ressentir l'expérience avant même de l'avoir vécue</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,350;0,6..72,400;0,6..72,500;1,6..72,350;1,6..72,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Thème « cuir » tiré du logo June : brun cuir, crème, étoile ✦ */
 :root{
   --cuir:#3A2D25; --cuir-deep:#2B231D; --cuir-soft:#4A3A2F;
   --creme:#F5EDE0; --creme-muted:#C9B9A4; --honey:#D89B4E;
   --line:rgba(245,237,224,.14); --line-strong:rgba(245,237,224,.3);
-  --serif:"Bodoni Moda", Didot, "Times New Roman", serif;
+  --serif:Newsreader, Georgia, "Times New Roman", serif;
   --sans:Manrope, system-ui, sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -52,7 +52,7 @@ header{position:sticky;top:16px;z-index:20;padding:0 20px}
 /* Hero : titre à gauche + mosaïque photo (Bartholomew + HOSPO) */
 .hero{padding:70px 0 90px}
 .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
-h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,1.3rem + 3.6vw,4.6rem);line-height:1.04;letter-spacing:-.015em;margin:22px 0 26px}
+h1{font-family:var(--serif);font-weight:350;font-size:clamp(2.5rem,1.3rem + 3.6vw,4.6rem);line-height:1.04;letter-spacing:-.015em;margin:22px 0 26px}
 h1 em,h2 em{font-style:italic;color:var(--honey)}
 .lede{color:var(--creme-muted);max-width:30em;font-size:18px}
 .for{margin-top:18px;font-size:14px;color:var(--creme-muted);border-left:1px solid var(--line-strong);padding-left:14px}
@@ -81,7 +81,7 @@ h1 em,h2 em{font-style:italic;color:var(--honey)}
 /* Portfolio filtrable (idée Billy Boy) */
 .work{padding:100px 0}
 .work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:38px}
-h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,1.1rem + 2.6vw,3.4rem);line-height:1.08;letter-spacing:-.01em;max-width:16em}
+h2{font-family:var(--serif);font-weight:350;font-size:clamp(2rem,1.1rem + 2.6vw,3.4rem);line-height:1.08;letter-spacing:-.01em;max-width:16em}
 .chips{display:flex;gap:8px}
 .chip{font:600 13px var(--sans);color:var(--creme);background:transparent;border:1px solid var(--line-strong);padding:9px 18px;border-radius:100px;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--creme);color:var(--cuir-deep);border-color:var(--creme)}
