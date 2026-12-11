@@ -4,20 +4,27 @@ import SiteNav from "@/components/june/SiteNav";
 import SiteFooter from "@/components/june/SiteFooter";
 import Split from "@/components/june/Split";
 import Media from "@/components/june/Media";
-import Mosaic from "@/components/june/Mosaic";
-import { CTA, CTA_HREF, LIEUX, METHODE, SAISON, SURTITRE, VIDEO } from "@/lib/site";
+import Intro from "@/components/accueil/Intro";
+import Familles from "@/components/accueil/Familles";
+import Secteurs from "@/components/accueil/Secteurs";
+import Alpe from "@/components/accueil/Alpe";
+import DevisForm from "@/components/accueil/DevisForm";
+import { DEVIS_DELAI, EN_CE_MOMENT, LIEUX, SAISON, SURTITRE, VIDEO } from "@/lib/site";
 import { OFFRE } from "@/lib/offres";
-import { PROJETS } from "@/lib/projets";
+import { FAMILLES, SECTEURS } from "@/lib/accueil";
 
 /*
-   Accueil : hero, le problème, l'offre signature, réalisations, méthode,
-   à propos, appel final. Textes et offre centralisés dans lib/.
+   Accueil (2026-12-11, demande de Robin) : écran d'arrivée cuir + signature
+   dorée, hero, le travail d'abord (photos, UGC, reels), les secteurs pour
+   se reconnaître, l'Alpe d'Huez en ce moment, l'offre, Ludivine, puis la
+   demande de devis en quatre étapes. Textes et données dans lib/.
 */
 const rv = (ms: number) => ({ "--rd": `${ms}ms` }) as React.CSSProperties;
 
 export default function Home() {
   return (
     <>
+      <Intro />
       <JuneV3Engine />
       <SiteNav />
       <main id="top">
@@ -36,59 +43,36 @@ export default function Home() {
               Photos, Reels et contenus prêts à partager pour les hébergements indépendants et expériences bien-être. Une communication professionnelle, sans avoir à tout créer vous-même.
             </p>
             <div className="hero__ctas rise" style={{ "--d": "820ms" } as React.CSSProperties}>
-              <a className="btn btn--light btn--up" href="/offre">
-                Découvrir l&apos;offre
+              <a className="btn btn--light btn--up" href="#devis">
+                Devis sous {DEVIS_DELAI}
               </a>
-              <a className="link-arrow" href="/realisations">
-                Voir les réalisations
+              <a className="link-arrow" href="#photos">
+                Voir le travail
               </a>
             </div>
           </div>
           <div className="hero__foot rise" style={{ "--d": "950ms" } as React.CSSProperties}>
-            <span>{LIEUX}</span>
-          </div>
-        </section>
-
-        {/* 02 — Portfolio */}
-        <section className="sel light" id="realisations" aria-label="Portfolio">
-          <div className="wrap">
-            <div className="sec__head sec__head--row">
-              <div>
-                <p className="k rv">Portfolio</p>
-                <Split as="h2" className="d h2" delay={80}>
-                  Des lieux à découvrir. <em>Des expériences à raconter.</em>
-                </Split>
-              </div>
-              <a className="btn btn--up rv" style={rv(160)} href="/realisations">
-                Voir les réalisations
+            {EN_CE_MOMENT ? (
+              <a className="live" href="#alpe">
+                <span className="alpe5__dot" aria-hidden="true" />
+                {EN_CE_MOMENT}
               </a>
-            </div>
-            <Mosaic projets={PROJETS} />
+            ) : (
+              <span>{LIEUX}</span>
+            )}
           </div>
         </section>
 
-        {/* 02 — Le problème */}
-        <section className="probleme light" aria-label="Le point de départ">
-          <div className="wrap probleme__grid">
-            <div className="probleme__copy">
-              <p className="k rv">Le point de départ</p>
-              <Split as="h2" className="d h2" delay={80}>
-                Votre métier, c&apos;est de faire vivre une expérience. <em>Pas de passer vos journées à créer du contenu.</em>
-              </Split>
-              <div className="ed rv" style={rv(160)}>
-                <p>Entre vos clients, les réservations, les prestations et le quotidien de votre activité, difficile de trouver le temps de communiquer régulièrement. Pourtant, vous avez tant de choses à montrer.</p>
-              </div>
-              <Split as="p" className="d strong" delay={240}>
-                Et si une seule journée suffisait ?
-              </Split>
-            </div>
-            <figure className="probleme__media rv rv--mask" style={rv(120)}>
-              <Media poster="/regard.jpg" alt="Ludivine prend des notes, carnet et téléphone en main, la caméra posée à côté" pos="50% 40%" w={1122} h={1402} px={20} />
-            </figure>
-          </div>
-        </section>
+        {/* 02 — Le travail : photos, UGC, reels */}
+        <Familles familles={FAMILLES} />
 
-        {/* 03 — L'offre signature */}
+        {/* 03 — Secteurs et clients accompagnés */}
+        <Secteurs secteurs={SECTEURS} />
+
+        {/* 04 — En ce moment : l'Alpe d'Huez */}
+        <Alpe />
+
+        {/* 05 — L'offre signature */}
         <section className="offre-sig sand" id="offre" aria-label="L'offre signature">
           <div className="wrap offre-sig__grid">
             <figure className="offre-sig__media rv rv--mask">
@@ -120,29 +104,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 05 — Méthode */}
-        <section className="approche light" id="methode" aria-label="La méthode">
-          <div className="wrap approche__head">
-            <div>
-              <p className="k rv">L&apos;approche</p>
-              <Split as="h2" className="d h2" delay={80}>
-                Quatre étapes, <em>un seul interlocuteur.</em>
-              </Split>
-            </div>
-          </div>
-          <div className="wrap">
-            <ol className="steps steps--line">
-              {METHODE.map(([n, t, p], i) => (
-                <li className="step rv" style={rv(i * 100)} key={n}>
-                  <p className="step__n">{n}</p>
-                  <h3 className="d">{t}</h3>
-                  <p>{p}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
-
         {/* 06 — À propos (inchangé) */}
         <section className="about sand" id="apropos" aria-label="Behind June">
           <div className="wrap about__grid">
@@ -164,16 +125,19 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 07 — Appel final */}
-        <section className="fin" id="contact" data-dark aria-label="Contact">
-          <Media poster="/alpe.jpg" alt="Chalet sous la neige face aux montagnes de l'Oisans" pos="60% 55%" w={1080} h={1616} px={30} />
-          <div className="wrap fin__inner">
-            <Split as="h2" className="d h2" delay={0}>
-              Et si on racontait <em>votre expérience ?</em>
-            </Split>
-            <a className="btn btn--light btn--up rv" style={rv(160)} href={CTA_HREF}>
-              {CTA}
-            </a>
+        {/* 07 — Demande de devis */}
+        <section className="devis night" id="devis" data-dark aria-labelledby="devis-t">
+          <div className="wrap devis__grid">
+            <div className="devis__copy">
+              <p className="k rv">Demande de devis</p>
+              <Split as="h2" className="d h2" delay={80} id="devis-t">
+                Votre devis <em>{`sous ${DEVIS_DELAI}.`}</em>
+              </Split>
+              <p className="devis__txt rv">Quatre questions, une minute. Je regarde votre lieu et je vous réponds avec une proposition.</p>
+            </div>
+            <div className="devis__form rv">
+              <DevisForm />
+            </div>
           </div>
         </section>
       </main>

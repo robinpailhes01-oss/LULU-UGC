@@ -48,3 +48,10 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
   magazine, très lisible. Appliquée à la maquette `previews/june-mix-cuir.html`. Le vrai site et la
   direction artistique (`design-direction`, `DESIGN.md`, qui disent encore Fraunces) ne sont pas encore
   mis à jour : en attente de son feu vert.
+- 2026-12-11 — Robin valide le passage au vrai site. Ses demandes, appliquées sur l'accueil :
+  écran d'arrivée en fond cuir avec la signature en jaune doré ; barre en verre fixée en bas de
+  l'écran ; une section par type de travail (shootings photo, vidéos UGC, reels) ; les secteurs et
+  clients accompagnés pour que chacun se reconnaisse ; « Actuellement à l'Alpe d'Huez » ; un
+  formulaire de devis en 4 étapes avec réponse sous 48 h. Raison : voir le travail tout de suite,
+  s'identifier, demander un devis sans effort. Les sections « Le point de départ » et « L'approche »
+  sont retirées de l'accueil pour aller plus vite au travail.

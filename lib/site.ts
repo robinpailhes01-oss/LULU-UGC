@@ -10,8 +10,10 @@ export const INSTAGRAM_URL = "";
 export const TIKTOK_URL = "";
 export const LINKEDIN_URL = "";
 
-export const CTA = "Parler de mon projet";
-export const CTA_HREF = "/contact";
+export const CTA = "Demander un devis";
+export const CTA_HREF = "/#devis";
+/** Délai de réponse promis sur les demandes de devis (décision de Robin, 2026-12-11). */
+export const DEVIS_DELAI = "48 h";
 
 export const SIGNATURE = "Vous faites vivre l'expérience. June la fait ressentir.";
 export const PROMESSE = "Des contenus qui donnent envie de vivre votre expérience. Sans avoir à les créer vous-même.";
@@ -19,21 +21,31 @@ export const POSITIONNEMENT = "Des lieux qui font vivre une expérience. Des con
 export const LIEUX = "Montpellier · Alpe d'Huez — hiver 2026/27";
 export const SURTITRE = ["Independent content studio", "Hospitality · Wellness"] as const;
 export const SAISON = "Présente à l'Alpe d'Huez et dans l'Oisans durant l'hiver 2026/2027.";
+/** Bandeau « en ce moment » : où se trouve Ludivine. Vider pour le masquer. */
+export const EN_CE_MOMENT = "Actuellement à l'Alpe d'Huez";
 
 /** Vidéos facultatives. Laisser vide tant que le fichier n'est pas déposé dans public/video/ (sinon requête 404 à chaque visite). */
 export const VIDEO = {
   hero: "",
-  approche: "/video/approche.mp4",
-  alpe: "/video/alpe.mp4",
+  approche: "",
+  alpe: "",
 };
 
 /** Menu : libellé, lien. Les ancres pointent vers l'accueil. */
 export const NAV = [
-  ["Accueil", "/"],
+  ["Réalisations", "/#photos"],
+  ["Secteurs", "/#secteurs"],
   ["L'offre", "/offre"],
-  ["Portfolio", "/realisations"],
   ["À propos", "/#apropos"],
   ["Contact", "/contact"],
+] as const;
+
+/** Barre en verre en bas d'écran : raccourcis vers les sections de l'accueil. */
+export const BARRE = [
+  ["Photos", "/#photos"],
+  ["UGC", "/#ugc"],
+  ["Reels", "/#reels"],
+  ["Secteurs", "/#secteurs"],
 ] as const;
 export const NAV_MOBILE = NAV;
 

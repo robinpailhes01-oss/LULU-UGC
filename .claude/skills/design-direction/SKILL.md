@@ -34,10 +34,14 @@ Règles :
 - Le honey ne sert qu'à la lumière (halos radiaux, lueur derrière le contenu).
 
 ## Typographie
-- **Display — Fraunces** (variable). Titres, gros chiffres, accents éditoriaux.
+- **Display — Newsreader** (variable, axe opsz). Titres, gros chiffres, accents éditoriaux.
+  Choisie par Robin le 2026-12-06 (Bodoni Moda refusée, remplace Fraunces). Servie par
+  `next/font/google` sous `--font-display`.
   Poids 300–500, optical size haute pour les grands titres. Italique pour l'accent chestnut.
   *N.B. : volontairement différent du Cormorant utilisé sur les autres marques de Robin —
   cette marque a sa propre voix.*
+- **Thème cuir (2026-12-11)** : les parties sombres prennent la couleur du logo, cuir `#3A2D25`
+  (profond `#2B231D`), et la signature / les accents sur fond sombre sont en jaune doré `#E0B354`.
 - **Texte / UI — Manrope** (300–600). Sous-titres, paragraphes, boutons, labels.
 - Chargement via `next/font/google` (pas de FOUT).
 - Échelle indicative (clamp pour le responsive) :

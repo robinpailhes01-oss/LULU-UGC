@@ -1,11 +1,13 @@
 ---
 name: June Content Studio
-description: Le mur de preuves — limestone qui glisse vers l'heure dorée, Fraunces léger et italique chestnut, plaques 9:16 et 4:5 à coins 18 px, un seul CTA pilule espresso.
+description: Le mur de preuves — limestone qui glisse vers l'heure dorée, Newsreader léger et italique chestnut, plaques 9:16 et 4:5 à coins 18 px, un seul CTA pilule espresso.
 colors:
   sand: "#F4F0E8"
   cream: "#FBF7F0"
   ink: "#241D17"
-  night: "#17110D"
+  night: "#3A2D25"
+  cuir-deep: "#2B231D"
+  or: "#E0B354"
   night-ink: "#F2E7D6"
   night-muted: "#BFAE98"
   chestnut: "#8B5E34"
@@ -23,67 +25,67 @@ colors:
   chip-veil: "rgba(251,247,240,.92)"
 typography:
   display:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(2.3rem, 1.2rem + 3.6vw, 4.4rem)"
     fontWeight: 340
     lineHeight: 1.02
     letterSpacing: "-0.02em"
     fontVariation: "'opsz' 144, 'SOFT' 30"
   display-accent:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontWeight: 380
     fontStyle: italic
   headline:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(2rem, 1.1rem + 2.9vw, 3.6rem)"
     fontWeight: 340
     lineHeight: 1.02
     letterSpacing: "-0.02em"
     fontVariation: "'opsz' 144, 'SOFT' 30"
   mirror:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(1.9rem, 1.1rem + 3.2vw, 4rem)"
     fontWeight: 340
     lineHeight: 1.08
     letterSpacing: "-0.018em"
     fontVariation: "'opsz' 144, 'SOFT' 30"
   signature:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(1.5rem, 1rem + 2vw, 2.7rem)"
     fontWeight: 340
     lineHeight: 1.12
     letterSpacing: "-0.015em"
     fontVariation: "'opsz' 144, 'SOFT' 30"
   nights:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(1.4rem, 1rem + 1.6vw, 2.4rem)"
     fontWeight: 340
     lineHeight: 1.15
     letterSpacing: "-0.015em"
     fontVariation: "'opsz' 144, 'SOFT' 30"
   about-line:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(1.3rem, 1rem + 1.2vw, 2rem)"
     fontWeight: 340
     lineHeight: 1.2
     letterSpacing: "-0.012em"
     fontVariation: "'opsz' 144, 'SOFT' 30"
   title:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(1.45rem, 1.15rem + .9vw, 2rem)"
     fontWeight: 400
     lineHeight: 1.02
     letterSpacing: "-0.02em"
     fontVariation: "'opsz' 144, 'SOFT' 30"
   side-title:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(1.4rem, 1.1rem + 1vw, 2.1rem)"
     fontWeight: 400
     lineHeight: 1.02
     letterSpacing: "-0.02em"
     fontVariation: "'opsz' 144, 'SOFT' 30"
   price-hero:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(3rem, 2rem + 4vw, 6rem)"
     fontWeight: 320
     lineHeight: 1
@@ -91,13 +93,13 @@ typography:
     fontVariation: "'opsz' 144, 'SOFT' 30"
     fontFeature: "tabular-nums lining-nums"
   price-all:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(1.4rem, 1rem + 1.4vw, 2.2rem)"
     fontWeight: 400
     fontStyle: italic
     lineHeight: 1.1
   price:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "clamp(2.4rem, 2rem + 1.4vw, 3.4rem)"
     fontWeight: 320
     lineHeight: 1
@@ -105,7 +107,7 @@ typography:
     fontVariation: "'opsz' 144, 'SOFT' 30"
     fontFeature: "tabular-nums lining-nums"
   step-number:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "2.6rem"
     fontWeight: 320
     lineHeight: 1
@@ -166,7 +168,7 @@ typography:
     fontSize: "0.98rem"
     fontWeight: 600
   mark:
-    fontFamily: "Fraunces, Georgia, 'Times New Roman', serif"
+    fontFamily: "Newsreader, Georgia, 'Times New Roman', serif"
     fontSize: "1.7rem"
     fontWeight: 400
     fontStyle: italic
@@ -276,6 +278,12 @@ components:
     rounded: "{rounded.sm}"
     padding: ".85rem 1rem"
 ---
+
+
+> **Mise à jour 2026-12-11 (décisions de Robin).** Titres en **Newsreader** (remplace Fraunces, choisie le
+> 2026-12-06). Les parties sombres prennent la couleur du logo : **cuir** `#3A2D25` (et `#2B231D` plus
+> profond). La signature et les accents sur fond sombre sont en **jaune doré** `#E0B354`. Les mentions
+> de Fraunces plus bas dans ce fichier valent désormais pour Newsreader (sans l'axe SOFT, qui n'existe pas).
 
 # Design System: June Content Studio
 

@@ -12,7 +12,7 @@
   --sc-accent: #8b5e34;
   --sc-accent-ink: #fbf7f0;
 
-  --sc-font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --sc-font-display: var(--font-display), Georgia, "Times New Roman", serif;
   --sc-font-text: var(--font-manrope), system-ui, sans-serif;
   --sc-font-mono: var(--font-manrope), system-ui, sans-serif;
 

@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
-import { Caveat, Fraunces, Manrope } from "next/font/google";
+import { Caveat, Manrope, Newsreader } from "next/font/google";
 import "./globals.css";
 import "./scrollcraft.css";
 import "./june.css";
 import "./june-v1.css";
 import "./june-v4.css";
+import "./june-v5.css";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-const fraunces = Fraunces({
+/* Titres : Newsreader, choisie par Robin le 2026-12-06 (remplace Fraunces). */
+const display = Newsreader({
   subsets: ["latin"],
-  variable: "--font-fraunces",
+  variable: "--font-display",
   display: "swap",
-  axes: ["opsz", "SOFT"],
+  style: ["normal", "italic"],
+  axes: ["opsz"],
 });
 
 const caveat = Caveat({
@@ -55,7 +58,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" className={`${fraunces.variable} ${manrope.variable} ${caveat.variable}`}>
+    <html lang="fr" className={`${display.variable} ${manrope.variable} ${caveat.variable}`}>
       <body className="font-sans">{children}</body>
     </html>
   );

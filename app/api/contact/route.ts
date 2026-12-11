@@ -10,6 +10,9 @@ type ContactPayload = {
   prestation?: string;
   localisation?: string;
   message?: string;
+  secteur?: string;
+  quand?: string;
+  telephone?: string;
   website?: string;
   elapsed?: number;
 };
@@ -33,8 +36,9 @@ export async function POST(request: Request) {
   if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return NextResponse.json({ error: "Indiquez un email pour qu'on puisse vous répondre." }, { status: 400 });
   }
+  // Le message est facultatif dans la demande de devis : les choix du formulaire suffisent.
   const message = clean(payload.message, 5000);
-  if (!message) {
+  if (!message && !clean(payload.prestation)) {
     return NextResponse.json({ error: "Décrivez votre projet en quelques phrases." }, { status: 400 });
   }
 
@@ -46,15 +50,20 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true, fallback: "mailto" });
   }
 
-  const lieu = clean(payload.etablissement) || clean(payload.lieu);
-  const details = [payload.prestation && `Prestation : ${clean(payload.prestation)}`, payload.site && `Site / Instagram : ${clean(payload.site)}`, payload.localisation && `Localisation : ${clean(payload.localisation)}`].filter(Boolean).join("\n");
+  const lieu = clean(payload.etablissement) || clean(payload.lieu) || clean(payload.localisation);
+  const details = [
+    payload.secteur && `Activité : ${clean(payload.secteur)}`,
+    payload.prestation && `Besoins : ${clean(payload.prestation)}`,
+    payload.quand && `Quand : ${clean(payload.quand)}`,
+    payload.telephone && `Téléphone : ${clean(payload.telephone, 40)}`, payload.site && `Site / Instagram : ${clean(payload.site)}`, payload.localisation && `Localisation : ${clean(payload.localisation)}`,
+  ].filter(Boolean).join("\n");
 
   const supabase = createClient(supabaseUrl, supabaseKey);
   const { error } = await supabase.from("contact_requests").insert({
     nom: clean(payload.nom),
     lieu,
     email,
-    message: details ? `${details}\n\n${message}` : message,
+    message: [details, message].filter(Boolean).join("\n\n"),
   });
 
   if (error) {

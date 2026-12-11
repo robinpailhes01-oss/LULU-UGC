@@ -24,7 +24,7 @@
   --gutter: clamp(1.25rem, 4vw, 4.5rem);
   --maxw: 84rem;
   --shadow: 0 2px 6px rgba(48, 42, 39, 0.08), 0 24px 50px -24px rgba(48, 42, 39, 0.35);
-  --serif: var(--font-fraunces), Georgia, serif;
+  --serif: var(--font-display), Georgia, serif;
 }
 html { scrollbar-color: rgba(112, 83, 68, 0.5) transparent; scroll-padding-top: 5rem; }
 body.v4 { background: var(--ivory); color: var(--ink); font-family: var(--font-manrope), system-ui, sans-serif; font-size: clamp(0.98rem, 0.94rem + 0.2vw, 1.06rem); line-height: 1.65; caret-color: var(--accent); overflow-x: hidden; -webkit-font-smoothing: antialiased; }

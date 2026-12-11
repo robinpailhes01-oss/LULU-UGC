@@ -23,7 +23,7 @@ function tokens(node: ReactNode, em = false, cls?: string): Tok[] {
   return [];
 }
 
-export default function Split({ as = "h2", className = "", children, delay = 0, style }: { as?: "h1" | "h2" | "h3" | "p"; className?: string; children: ReactNode; delay?: number; style?: CSSProperties }) {
+export default function Split({ as = "h2", className = "", children, delay = 0, style, id }: { as?: "h1" | "h2" | "h3" | "p"; className?: string; children: ReactNode; delay?: number; style?: CSSProperties; id?: string }) {
   const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -81,5 +81,5 @@ export default function Split({ as = "h2", className = "", children, delay = 0, 
       " "
     );
   });
-  return createElement(as, { ref, className: `split ${className}`.trim(), "aria-label": label, style: { "--sd": `${delay}ms`, ...style } as CSSProperties }, out);
+  return createElement(as, { ref, id, className: `split ${className}`.trim(), "aria-label": label, style: { "--sd": `${delay}ms`, ...style } as CSSProperties }, out);
 }

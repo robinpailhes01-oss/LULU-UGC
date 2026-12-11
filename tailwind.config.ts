@@ -25,7 +25,7 @@ const config: Config = {
         line: "rgba(36,29,23,.12)",
       },
       fontFamily: {
-        display: ["var(--font-fraunces)", "Georgia", "serif"],
+        display: ["var(--font-display)", "Georgia", "serif"],
         sans: ["var(--font-manrope)", "system-ui", "sans-serif"],
         script: ["var(--font-script)", "cursive"],
       },

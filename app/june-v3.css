@@ -34,7 +34,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .v3 section { position: relative; scroll-margin-top: 4rem; }
 
 .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gutter); }
-.d { font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; line-height: 1.04; letter-spacing: -0.015em; text-wrap: balance; }
+.d { font-family: var(--font-display), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; line-height: 1.04; letter-spacing: -0.015em; text-wrap: balance; }
 .d em { font-style: italic; font-weight: 360; }
 .h2 { font-size: clamp(2rem, 1.1rem + 2.9vw, 3.6rem); }
 .h3 { font-size: clamp(1.4rem, 1.1rem + 0.9vw, 1.9rem); font-weight: 380; }
@@ -71,7 +71,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .nav.is-hidden { transform: translateY(-110%); }
 .nav > * { position: relative; }
 .mark { display: flex; flex-direction: column; gap: 0.15rem; text-decoration: none; color: inherit; }
-.mark b { font-family: var(--font-fraunces), Georgia, serif; font-weight: 400; font-variation-settings: "opsz" 144, "SOFT" 0; font-size: 1.55rem; line-height: 1; letter-spacing: 0.14em; text-transform: uppercase; }
+.mark b { font-family: var(--font-display), Georgia, serif; font-weight: 400; font-variation-settings: "opsz" 144, "SOFT" 0; font-size: 1.55rem; line-height: 1; letter-spacing: 0.14em; text-transform: uppercase; }
 .mark small { font-size: 0.5rem; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; opacity: 0.8; }
 .nav__links { display: flex; gap: clamp(1rem, 2.4vw, 2.6rem); }
 .nav__links a { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; text-decoration: none; color: inherit; opacity: 0.85; transition: opacity 0.25s; }
@@ -119,7 +119,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .tile:hover img { transform: scale(1.05); }
 .tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16, 12, 9, 0) 40%, rgba(16, 12, 9, 0.88) 100%); }
 .tile__cap { position: absolute; left: 1rem; right: 1rem; bottom: 1rem; z-index: 2; display: flex; flex-direction: column; gap: 0.3rem; }
-.tile__n { font-family: var(--font-fraunces), Georgia, serif; font-size: 1.1rem; font-weight: 340; letter-spacing: 0.06em; color: var(--night-muted); }
+.tile__n { font-family: var(--font-display), Georgia, serif; font-size: 1.1rem; font-weight: 340; letter-spacing: 0.06em; color: var(--night-muted); }
 .tile__cap b { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; }
 .tile__cap span { font-size: 0.68rem; color: var(--night-muted); line-height: 1.4; }
 
@@ -128,13 +128,13 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .ed { display: flex; flex-direction: column; gap: 1.1rem; }
 .ed .h2 { margin-bottom: 0.6rem; }
 .ed p { max-width: 54ch; }
-.ed .big { font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.3rem, 1rem + 1.2vw, 1.9rem); line-height: 1.25; letter-spacing: -0.01em; max-width: 30ch; }
-.ed .turn { margin-top: 0.8rem; font-family: var(--font-fraunces), Georgia, serif; font-style: italic; font-weight: 360; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.4rem); line-height: 1.15; max-width: 24ch; }
+.ed .big { font-family: var(--font-display), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.3rem, 1rem + 1.2vw, 1.9rem); line-height: 1.25; letter-spacing: -0.01em; max-width: 30ch; }
+.ed .turn { margin-top: 0.8rem; font-family: var(--font-display), Georgia, serif; font-style: italic; font-weight: 360; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.4rem); line-height: 1.15; max-width: 24ch; }
 .light .ed .turn { color: var(--chestnut); }
 .night .ed .turn { color: var(--honey); }
 .ed .after { max-width: 44ch; }
 .light .ed .after { color: var(--muted); }
-.sig { margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--line); font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.35rem, 1rem + 1.4vw, 2.2rem); line-height: 1.15; letter-spacing: -0.012em; max-width: 26ch; }
+.sig { margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--line); font-family: var(--font-display), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.35rem, 1rem + 1.4vw, 2.2rem); line-height: 1.15; letter-spacing: -0.012em; max-width: 26ch; }
 .sig em { font-style: italic; }
 .light .sig em { color: var(--chestnut); }
 
@@ -159,11 +159,11 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .ce__intro .lede { max-width: none; }
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 clamp(1.4rem, 3vw, 3rem); }
 .step { padding: 0.4rem 0 0 clamp(1rem, 2vw, 1.6rem); border-left: 1px solid var(--line); display: flex; flex-direction: column; gap: 0.6rem; }
-.step__n { font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-size: 1.6rem; line-height: 1; letter-spacing: 0.04em; color: var(--muted); }
+.step__n { font-family: var(--font-display), Georgia, serif; font-weight: 340; font-size: 1.6rem; line-height: 1; letter-spacing: 0.04em; color: var(--muted); }
 .step h3 { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; margin-top: 0.2rem; }
-.step .big { font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.15rem, 1rem + 0.7vw, 1.5rem); line-height: 1.25; }
+.step .big { font-family: var(--font-display), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.15rem, 1rem + 0.7vw, 1.5rem); line-height: 1.25; }
 .step p { color: var(--muted); font-size: 0.9rem; max-width: 26ch; }
-.step .list { color: var(--ink); display: flex; flex-direction: column; gap: 0.05rem; font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-size: 1.05rem; line-height: 1.35; }
+.step .list { color: var(--ink); display: flex; flex-direction: column; gap: 0.05rem; font-family: var(--font-display), Georgia, serif; font-weight: 340; font-size: 1.05rem; line-height: 1.35; }
 .step .list span:last-child { font-style: italic; color: var(--chestnut); }
 .ce__foot { margin-top: clamp(2.5rem, 5vw, 4rem); display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; flex-wrap: wrap; }
 .ce__foot .sig { margin: 0; padding: 0; border: 0; }
@@ -179,7 +179,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .fmt .plate { width: 100%; }
 .fmt h3 { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; }
 .fmt p { font-size: 0.88rem; color: var(--night-muted); }
-.formats__end { margin-top: clamp(2.5rem, 5vw, 4rem); font-family: var(--font-fraunces), Georgia, serif; font-style: italic; font-weight: 360; font-size: clamp(1.4rem, 1rem + 1.4vw, 2.2rem); line-height: 1.2; color: var(--honey); max-width: 26ch; }
+.formats__end { margin-top: clamp(2.5rem, 5vw, 4rem); font-family: var(--font-display), Georgia, serif; font-style: italic; font-weight: 360; font-size: clamp(1.4rem, 1rem + 1.4vw, 2.2rem); line-height: 1.2; color: var(--honey); max-width: 26ch; }
 
 /* ---------- plaques ---------- */
 .plate { position: relative; aspect-ratio: 9 / 16; overflow: hidden; background: #2a2019; isolation: isolate; --dev: 0; }
@@ -203,7 +203,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .wk__cap { padding: 0.8rem 0.1rem 0.2rem; display: flex; flex-direction: column; gap: 0.15rem; }
 .wk__cap b { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; }
 .wk__cap span { font-size: 0.82rem; color: var(--muted); }
-.work__end { margin-top: clamp(2.5rem, 5vw, 4rem); font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.35rem, 1rem + 1.4vw, 2.2rem); line-height: 1.15; max-width: 26ch; }
+.work__end { margin-top: clamp(2.5rem, 5vw, 4rem); font-family: var(--font-display), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.35rem, 1rem + 1.4vw, 2.2rem); line-height: 1.15; max-width: 26ch; }
 .work__end em { font-style: italic; color: var(--chestnut); }
 
 /* Galerie : pièce en avant, filtres, grille */
@@ -250,7 +250,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .offer__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
 .offer__side { position: sticky; top: 6rem; display: flex; flex-direction: column; gap: 1.2rem; align-items: flex-start; }
 .offer__side .ce__title { font-size: clamp(2rem, 1.1rem + 3.2vw, 4rem); }
-.offer__price { font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-size: clamp(1.4rem, 1.1rem + 1.4vw, 2.2rem); line-height: 1.1; }
+.offer__price { font-family: var(--font-display), Georgia, serif; font-weight: 340; font-size: clamp(1.4rem, 1.1rem + 1.4vw, 2.2rem); line-height: 1.1; }
 .offer__price .eur { font-family: var(--font-manrope), system-ui, sans-serif; font-size: 0.7em; position: relative; top: -0.15em; }
 .offer__side p.muted { max-width: 34ch; }
 .offer__list { display: flex; flex-direction: column; }
@@ -262,7 +262,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .offer__block { margin-top: clamp(2rem, 4vw, 3rem); display: flex; flex-direction: column; gap: 0.8rem; }
 .offer__block .k { margin-bottom: 0.3rem; }
 .offer__block p { max-width: 54ch; }
-.offer__block .big { font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.15rem, 1rem + 0.8vw, 1.5rem); line-height: 1.3; }
+.offer__block .big { font-family: var(--font-display), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.15rem, 1rem + 0.8vw, 1.5rem); line-height: 1.3; }
 
 /* ---------- 08 Ludivine ---------- */
 .about__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
@@ -281,7 +281,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .alpe__title em { color: var(--honey); }
 .alpe__season { margin-top: 0.6rem; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(242, 231, 214, 0.75); }
 .alpe .ed p { color: rgba(242, 231, 214, 0.9); }
-.alpe .ask { font-family: var(--font-fraunces), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.4rem, 1rem + 1.6vw, 2.4rem); line-height: 1.15; display: flex; flex-direction: column; gap: 0.2rem; }
+.alpe .ask { font-family: var(--font-display), Georgia, serif; font-weight: 340; font-variation-settings: "opsz" 144, "SOFT" 10; font-size: clamp(1.4rem, 1rem + 1.6vw, 2.4rem); line-height: 1.15; display: flex; flex-direction: column; gap: 0.2rem; }
 .alpe .turn { color: var(--honey); font-style: italic; }
 
 /* ---------- 10 contact ---------- */
@@ -304,7 +304,7 @@ body.v3 { background: var(--night); color: var(--night-ink); font-family: var(--
 .faq__head .h2 em { color: var(--chestnut); }
 .faq details { border-top: 1px solid var(--line); }
 .faq details:last-of-type { border-bottom: 1px solid var(--line); }
-.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.15rem 0; font-family: var(--font-fraunces), Georgia, serif; font-weight: 380; font-size: clamp(1.05rem, 1rem + 0.45vw, 1.35rem); line-height: 1.25; }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.15rem 0; font-family: var(--font-display), Georgia, serif; font-weight: 380; font-size: clamp(1.05rem, 1rem + 0.45vw, 1.35rem); line-height: 1.25; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary svg { width: 1.1rem; height: 1.1rem; flex: none; transition: transform 0.35s var(--ease); }
 .faq details[open] summary svg { transform: rotate(45deg); }
