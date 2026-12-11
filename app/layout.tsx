@@ -6,6 +6,7 @@ import "./june.css";
 import "./june-v1.css";
 import "./june-v4.css";
 import "./june-v5.css";
+import "./june-v6.css";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 /* Titres : Newsreader, choisie par Robin le 2026-12-06 (remplace Fraunces). */

@@ -103,9 +103,9 @@ export default function DevisForm() {
       const data = await r.json();
       if (!r.ok) throw new Error(data.error ?? "");
       if (data.fallback === "mailto") {
-        const subject = encodeURIComponent(`Demande de devis — ${payload.etablissement || payload.nom}`);
+        const subject = encodeURIComponent(`Demande de devis : ${payload.etablissement || payload.nom}`);
         const body = encodeURIComponent(
-          `Activité : ${payload.secteur}\nBesoins : ${payload.prestation}\nLieu : ${payload.localisation}\nQuand : ${payload.quand || "—"}\n\nNom : ${payload.nom}\nEmail : ${payload.email}\nÉtablissement : ${payload.etablissement || "—"}\nTéléphone : ${payload.telephone || "—"}\n\n${payload.message}`
+          `Activité : ${payload.secteur}\nBesoins : ${payload.prestation}\nLieu : ${payload.localisation}\nQuand : ${payload.quand || "non précisé"}\n\nNom : ${payload.nom}\nEmail : ${payload.email}\nÉtablissement : ${payload.etablissement || "non précisé"}\nTéléphone : ${payload.telephone || "non précisé"}\n\n${payload.message}`
         );
         window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
       }

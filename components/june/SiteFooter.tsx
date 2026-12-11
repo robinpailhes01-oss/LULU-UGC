@@ -1,4 +1,5 @@
-import { BARRE, CONTACT_EMAIL, CTA, CTA_HREF, DEVIS_DELAI, INSTAGRAM_URL, LIEUX, LINKEDIN_URL, NAV_MOBILE, SIGNATURE, TIKTOK_URL } from "@/lib/site";
+import GlassFolio from "@/components/accueil/GlassFolio";
+import { CONTACT_EMAIL, INSTAGRAM_URL, LIEUX, LINKEDIN_URL, NAV_MOBILE, SIGNATURE, TIKTOK_URL } from "@/lib/site";
 
 /** Pied de page commun, espresso. Contact direct visible. */
 export default function SiteFooter() {
@@ -9,23 +10,8 @@ export default function SiteFooter() {
   ].filter(([, url]) => url);
   return (
     <>
-    {/* Barre en verre, fixée en bas de l'écran sur tout le site. */}
-    <nav className="glass" aria-label="Raccourcis">
-      <a className="glass__mark" href="/" aria-label="June Content Studio, accueil">
-        JUNE<span aria-hidden="true">✦</span>
-      </a>
-      <span className="glass__links">
-        {BARRE.map(([label, h]) => (
-          <a key={h} href={h}>
-            {label}
-          </a>
-        ))}
-      </span>
-      <a className="glass__cta" href={CTA_HREF}>
-        {CTA}
-        <small> · sous {DEVIS_DELAI}</small>
-      </a>
-    </nav>
+    {/* Barre en verre, fixée en bas de l'écran sur tout le site (folio sur l'accueil). */}
+    <GlassFolio />
     <footer className="foot night" data-dark>
       <div className="wrap foot__grid">
         <div className="foot__brand">

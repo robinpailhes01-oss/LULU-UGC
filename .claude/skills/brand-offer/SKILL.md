@@ -76,3 +76,9 @@ doit presque vivre une Content Experience en parcourant le site. DA conservée (
 > Mise à jour 2026-10-14 (brief final) : cibles = hébergements indépendants et expériences bien-être ; promesse « Des contenus qui donnent envie de vivre votre expérience. Sans avoir à les créer vous-même. » ; signature « Vous faites vivre l'expérience. June la fait ressentir. » ; une seule offre, Experience Content Day (8 Reels, 30 photos, 4 carrousels, B-rolls, June Content Board), extras à la carte et Event Coverage sur devis, dans lib/offres.ts ; méthode Comprendre · Révéler · Créer · Partager ; prix « À partir de 490 € — sur devis » sur /offre seulement (lib/pricing.ts) ; menu Accueil · L'offre · Réalisations · À propos · Contact. Ce brief prime sur les précédents.
 
 > Mise à jour 2026-10-14 (V2 éditoriale) : hero « Vous faites vivre l'expérience. Je m'occupe de la raconter. » ; surtitre Independent content studio · Hospitality · Wellness ; portfolio en mosaïque dès le deuxième écran ; CTA unique « Parler de mon projet ↗ » ; menu Accueil · L'offre · Portfolio · À propos · Contact ; extras « Besoin d'un petit plus ? » (5 dont Diagnostic visuel) ; Event Coverage « Les expériences se vivent aussi ensemble. » ; tarif « À partir de 490 € — devis personnalisé ». Direction : docs/direction-v2-editoriale.md.
+
+> Mise à jour 2026-12-11 (Robin) : **les cibles s'élargissent à tous les établissements et
+> expériences**, pas seulement les hébergements indépendants et le bien-être : restaurants, bars,
+> hôtels, gîtes, bien-être, activités, tourisme, expériences. Raison : Ludivine peut créer du contenu
+> pour tous ces lieux, et le site doit permettre à chacun de s'y reconnaître. Ce point prime sur la
+> mise à jour du 2026-10-14 pour la partie « cibles ».

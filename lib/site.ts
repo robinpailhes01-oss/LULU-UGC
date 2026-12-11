@@ -18,7 +18,7 @@ export const DEVIS_DELAI = "48 h";
 export const SIGNATURE = "Vous faites vivre l'expérience. June la fait ressentir.";
 export const PROMESSE = "Des contenus qui donnent envie de vivre votre expérience. Sans avoir à les créer vous-même.";
 export const POSITIONNEMENT = "Des lieux qui font vivre une expérience. Des contenus qui donnent envie de la vivre.";
-export const LIEUX = "Montpellier · Alpe d'Huez — hiver 2026/27";
+export const LIEUX = "Montpellier · Alpe d'Huez, hiver 2026/27";
 export const SURTITRE = ["Independent content studio", "Hospitality · Wellness"] as const;
 export const SAISON = "Présente à l'Alpe d'Huez et dans l'Oisans durant l'hiver 2026/2027.";
 /** Bandeau « en ce moment » : où se trouve Ludivine. Vider pour le masquer. */
@@ -34,7 +34,7 @@ export const VIDEO = {
 /** Menu : libellé, lien. Les ancres pointent vers l'accueil. */
 export const NAV = [
   ["Réalisations", "/#photos"],
-  ["Secteurs", "/#secteurs"],
+  ["Votre univers", "/#univers"],
   ["L'offre", "/offre"],
   ["À propos", "/#apropos"],
   ["Contact", "/contact"],
@@ -45,7 +45,7 @@ export const BARRE = [
   ["Photos", "/#photos"],
   ["UGC", "/#ugc"],
   ["Reels", "/#reels"],
-  ["Secteurs", "/#secteurs"],
+  ["Univers", "/#univers"],
 ] as const;
 export const NAV_MOBILE = NAV;
 

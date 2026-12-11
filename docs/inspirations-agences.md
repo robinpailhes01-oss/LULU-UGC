@@ -55,3 +55,6 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
   formulaire de devis en 4 étapes avec réponse sous 48 h. Raison : voir le travail tout de suite,
   s'identifier, demander un devis sans effort. Les sections « Le point de départ » et « L'approche »
   sont retirées de l'accueil pour aller plus vite au travail.
+- 2026-12-11 — Robin élargit les cibles : création de contenu pour tous les établissements et
+  expériences (restaurants, bars, hôtels, gîtes, bien-être, activités, tourisme). Refonte de
+  l'accueil lancée avec la méthode scrollcraft (interview d'abord).
