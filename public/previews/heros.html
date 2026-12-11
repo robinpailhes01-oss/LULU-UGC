@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>June · propositions de hero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f5f0e9;--sand:#e9e0d4;--ink:#302a27;--muted:#705344;--cuir:#3a2d25;--cuir-deep:#2b231d;--or:#e0b354;--cream:#f2e7d6;--serif:"Newsreader",Georgia,serif;--sans:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:#111;color:var(--ink);-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.h{position:relative;min-height:100svh;overflow:hidden;display:flex}
+.tag{position:absolute;z-index:20;top:1rem;left:50%;transform:translateX(-50%);font-size:.6rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;background:#fff;color:#111;padding:.4rem .8rem;border-radius:100px;opacity:.9}
+/* logo */
+.logo{font-family:var(--serif);font-weight:350;letter-spacing:.06em;line-height:1;display:inline-flex;flex-direction:column;align-items:center}
+.logo b{font-weight:inherit;font-size:1.5rem}
+.logo b i{font-style:normal;color:var(--or);font-size:.55em;vertical-align:.8em;margin-left:.05em}
+.logo small{font-family:var(--sans);font-size:.5rem;font-weight:600;letter-spacing:.5em;margin-top:.4rem;padding-left:.5em}
+/* cadre : les quatre coins du viseur */
+.fr{position:absolute;inset:0;pointer-events:none}
+.fr span{position:absolute;width:clamp(1.2rem,2.4vw,2rem);height:clamp(1.2rem,2.4vw,2rem);border:0 solid currentColor}
+.fr span:nth-child(1){top:var(--i,0);left:var(--i,0);border-top-width:1.5px;border-left-width:1.5px}
+.fr span:nth-child(2){top:var(--i,0);right:var(--i,0);border-top-width:1.5px;border-right-width:1.5px}
+.fr span:nth-child(3){bottom:var(--i,0);left:var(--i,0);border-bottom-width:1.5px;border-left-width:1.5px}
+.fr span:nth-child(4){bottom:var(--i,0);right:var(--i,0);border-bottom-width:1.5px;border-right-width:1.5px}
+.cta{display:inline-flex;align-items:center;gap:.7rem;font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:.95rem 1.4rem;border-radius:100px}
+.cta::after{content:"→";letter-spacing:0;font-size:.95rem}
+.live{display:inline-flex;align-items:center;gap:.55rem;font-size:.6rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.live::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--or);box-shadow:0 0 0 0 rgba(224,179,84,.6);animation:live 2s infinite}
+@keyframes live{70%{box-shadow:0 0 0 .5rem rgba(224,179,84,0)}100%{box-shadow:0 0 0 0 rgba(224,179,84,0)}}
+.ttl{font-family:var(--serif);font-weight:320;line-height:1;letter-spacing:-.02em}
+.ttl em{font-weight:300}
+
+/* ---------- A · Plein cadre ---------- */
+.a{color:var(--cream);background:#1a130d}
+.a .bg{position:absolute;inset:0}
+.a .bg img{object-position:70% 50%;animation:kb 18s ease-out both}
+@keyframes kb{from{transform:scale(1.08)}to{transform:none}}
+.a .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,10,.45),transparent 30%,transparent 55%,rgba(20,14,10,.7))}
+.a .fr{--i:clamp(1rem,2.5vw,2.2rem);color:rgba(242,231,214,.85);z-index:2}
+.a .in{position:relative;z-index:3;width:100%;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(2.2rem,5vw,4rem)}
+.a .top{display:flex;justify-content:center}
+.a .bot{display:flex;justify-content:space-between;align-items:end;gap:2rem}
+.a .ttl{font-size:clamp(2.6rem,1rem + 5vw,5.6rem)}
+.a .ttl em{color:var(--or)}
+.a .side{display:flex;flex-direction:column;align-items:flex-end;gap:1.1rem}
+.a .cta{background:var(--cream);color:var(--cuir-deep)}
+.a .rec{position:absolute;z-index:3;top:clamp(2.2rem,5vw,4rem);left:clamp(2.2rem,5vw,4rem)}
+
+/* ---------- B · Triptyque ---------- */
+.b{background:var(--ivory);flex-direction:column;align-items:center;justify-content:center;gap:clamp(2rem,4vw,3rem);padding:4.5rem 1.5rem 3rem}
+.b .logo b{font-size:clamp(3rem,2rem + 4vw,5.5rem)}
+.b .logo small{font-size:.6rem}
+.b .row{display:flex;align-items:center;gap:clamp(.8rem,2.4vw,2.2rem)}
+.b figure{display:flex;flex-direction:column;gap:.7rem;align-items:center}
+.b .ph{position:relative;width:clamp(6.5rem,16vw,15rem);aspect-ratio:3/4;padding:clamp(.5rem,1vw,.8rem);color:var(--muted)}
+.b .ph.mid{width:clamp(8rem,20vw,18.5rem)}
+.b .ph .im{position:relative;width:100%;height:100%;overflow:hidden}
+.b .sw{display:flex;gap:.35rem}
+.b .sw i{width:.7rem;height:.7rem;border-radius:50%}
+.b figcaption{font-family:var(--serif);font-style:italic;font-size:.95rem;color:var(--muted)}
+.b .bot{display:flex;flex-direction:column;align-items:center;gap:1.2rem;text-align:center}
+.b .ttl{font-size:clamp(1.4rem,1rem + 1.2vw,2rem)}
+.b .ttl em{color:var(--muted)}
+.b .cta{background:var(--cuir);color:var(--cream)}
+
+/* ---------- C · Cuir ---------- */
+.c{background:radial-gradient(900px 600px at 30% 20%,rgba(98,74,58,.55),transparent 65%),radial-gradient(800px 600px at 80% 80%,rgba(30,23,18,.6),transparent 60%),var(--cuir);color:var(--cream);align-items:center;justify-content:center}
+.c::after{content:"";position:absolute;inset:0;opacity:.3;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.c .word{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-weight:300;font-size:clamp(7rem,2rem + 24vw,26rem);letter-spacing:.04em;line-height:1;color:rgba(242,231,214,.92);user-select:none}
+.c .word i{font-style:normal;color:var(--or);font-size:.4em;vertical-align:.95em}
+.c .win{position:relative;z-index:2;width:clamp(11rem,22vw,19rem);aspect-ratio:4/5;padding:.8rem;color:var(--or)}
+.c .win .im{position:relative;width:100%;height:100%;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.c .win img{position:absolute;inset:0;opacity:0;animation:fade 16s infinite}
+.c .win img:nth-child(2){animation-delay:4s}.c .win img:nth-child(3){animation-delay:8s}.c .win img:nth-child(4){animation-delay:12s}
+@keyframes fade{0%{opacity:0;transform:scale(1.06)}6%{opacity:1}25%{opacity:1}31%{opacity:0;transform:none}100%{opacity:0}}
+.c .cap{position:absolute;z-index:3;bottom:clamp(2rem,5vw,3.4rem);left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:1.2rem;text-align:center}
+.c .cap p{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,.9rem + .8vw,1.5rem)}
+.c .cap p em{color:var(--or)}
+.c .cta{border:1px solid rgba(242,231,214,.4)}
+.c .top{position:absolute;z-index:3;top:clamp(2rem,4vw,3rem);left:0;right:0;display:flex;justify-content:center}
+
+/* ---------- D · Nuancier ---------- */
+.d{background:var(--sand)}
+.d .grid{width:100%;display:grid;grid-template-columns:1.05fr 1fr}
+.d .left{position:relative;padding:clamp(1.2rem,3vw,2.6rem);color:var(--cream)}
+.d .left .im{position:relative;width:100%;height:100%;overflow:hidden}
+.d .left img{position:absolute;inset:0;opacity:0;animation:fade3 15s infinite}
+.d .left img:nth-child(2){animation-delay:5s}.d .left img:nth-child(3){animation-delay:10s}
+@keyframes fade3{0%{opacity:0}5%{opacity:1}33%{opacity:1}38%{opacity:0}100%{opacity:0}}
+.d .left .fr{--i:clamp(2rem,4vw,3.6rem)}
+.d .right{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(2rem,4vw,3.6rem) clamp(1.5rem,5vw,5rem)}
+.d .right .logo{align-items:flex-start}
+.d .right .logo small{padding-left:0}
+.d .ttl{font-size:clamp(2.4rem,1rem + 4.2vw,5rem)}
+.d .ttl em{color:var(--muted)}
+.d .fan{display:flex;gap:.5rem;height:clamp(4rem,10vh,6.5rem)}
+.d .fan i{flex:1;border-radius:2px;animation:sw 15s infinite step-end}
+@keyframes sw{0%{background:var(--c1)}33.3%{background:var(--c2)}66.6%{background:var(--c3)}}
+.d .fan i{transition:background 1.2s}
+.d .foot{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.d .cta{background:var(--cuir);color:var(--cream)}
+
+@media (max-width:760px){
+  .a .bot{flex-direction:column;align-items:flex-start}
+  .a .side{align-items:flex-start}
+  .a .rec{top:auto;bottom:6.2rem;left:auto;right:2.2rem}
+  .a .top{padding-top:1.4rem}
+  .b .ph{width:27vw}.b .ph.mid{width:34vw}
+  .b figcaption{font-size:.8rem}
+  .c .word{font-size:29vw;align-content:start;padding-top:22svh}
+  .c .win{width:56vw}
+  .d .grid{grid-template-columns:1fr;grid-template-rows:58svh auto}
+  .d .right{gap:1.6rem}
+  .d .foot{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.c .win img:first-child,.d .left img:first-child{opacity:1}}
+</style>
+</head>
+<body>
+
+<!-- A · Plein cadre -->
+<section class="h a" id="a">
+  <span class="tag">A · Plein cadre</span>
+  <div class="bg"><img src="/hero.jpg" alt="Ludivine photographie un petit-déjeuner face aux montagnes"></div>
+  <div class="fr"><span></span><span></span><span></span><span></span></div>
+  <span class="live rec">Alpe d'Huez, cet hiver</span>
+  <div class="in">
+    <div class="top"><span class="logo"><b>JUNE<i>✦</i></b><small>CONTENT STUDIO</small></span></div>
+    <div></div>
+    <div class="bot">
+      <h1 class="ttl">Vous faites vivre l'expérience.<br><em>Je la raconte.</em></h1>
+      <div class="side"><a class="cta" href="#">Devis sous 48 h</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- B · Triptyque -->
+<section class="h b" id="b">
+  <span class="tag">B · Triptyque</span>
+  <span class="logo"><b>JUNE<i>✦</i></b><small>CONTENT STUDIO</small></span>
+  <div class="row">
+    <figure><div class="ph"><div class="im"><img src="/realisations/shooting-hotel-moment-a-deux.jpg" alt="Un moment à deux sur le balcon" style="object-position:50% 40%"></div><div class="fr"><span></span><span></span><span></span><span></span></div></div>
+      <span class="sw"><i style="background:#c7c8d1"></i><i style="background:#5e504a"></i><i style="background:#2c1c14"></i></span><figcaption>Hôtels</figcaption></figure>
+    <figure><div class="ph mid"><div class="im"><img src="/realisations/harmonie-yacht-shooting.jpg" alt="Amis à bord au coucher du soleil" style="object-position:50% 35%"></div><div class="fr"><span></span><span></span><span></span><span></span></div></div>
+      <span class="sw"><i style="background:#717178"></i><i style="background:#9b9a98"></i><i style="background:#2b2625"></i></span><figcaption>Expériences</figcaption></figure>
+    <figure><div class="ph"><div class="im"><img src="/realisations/shooting-hotel-piscine.jpg" alt="Piscine sous les arcades" style="object-position:50% 60%"></div><div class="fr"><span></span><span></span><span></span><span></span></div></div>
+      <span class="sw"><i style="background:#a48b79"></i><i style="background:#42473d"></i><i style="background:#c2b3a6"></i></span><figcaption>Bien-être</figcaption></figure>
+  </div>
+  <div class="bot">
+    <h1 class="ttl">Vous faites vivre l'expérience. <em>Je la raconte.</em></h1>
+    <a class="cta" href="#">Devis sous 48 h</a>
+  </div>
+</section>
+
+<!-- C · Cuir -->
+<section class="h c" id="c">
+  <span class="tag">C · Cuir</span>
+  <div class="top"><span class="live">Alpe d'Huez, cet hiver</span></div>
+  <div class="word" aria-hidden="true"><span>JUNE<i>✦</i></span></div>
+  <div class="win"><div class="im">
+    <img src="/realisations/shooting-hotel-piscine-ext.jpg" alt="" style="object-position:50% 55%">
+    <img src="/realisations/harmonie-yacht-shooting.jpg" alt="" style="object-position:50% 35%">
+    <img src="/realisations/shooting-hotel-moment-a-deux.jpg" alt="" style="object-position:50% 40%">
+    <img src="/realisations/shooting-hotel-couple-terrasse.jpg" alt="">
+  </div><div class="fr"><span></span><span></span><span></span><span></span></div></div>
+  <div class="cap">
+    <p>Vous faites vivre l'expérience. <em>Je la raconte.</em></p>
+    <a class="cta" href="#">Devis sous 48 h</a>
+  </div>
+</section>
+
+<!-- D · Nuancier -->
+<section class="h d" id="d">
+  <span class="tag">D · Nuancier</span>
+  <div class="grid">
+    <div class="left"><div class="im">
+      <img src="/realisations/shooting-hotel-piscine-ext.jpg" alt="" style="object-position:50% 55%">
+      <img src="/realisations/shooting-hotel-moment-a-deux.jpg" alt="" style="object-position:50% 40%">
+      <img src="/realisations/shooting-hotel-jardins.jpg" alt="">
+    </div><div class="fr"><span></span><span></span><span></span><span></span></div></div>
+    <div class="right">
+      <span class="logo"><b>JUNE<i>✦</i></b><small>CONTENT STUDIO</small></span>
+      <h1 class="ttl">Vous faites vivre l'expérience.<br><em>Je la raconte.</em></h1>
+      <div class="fan">
+        <i style="--c1:#c1b8b0;--c2:#c7c8d1;--c3:#efecea"></i>
+        <i style="--c1:#8b7e67;--c2:#5e504a;--c3:#856949"></i>
+        <i style="--c1:#423621;--c2:#2c1c14;--c3:#342914"></i>
+        <i style="--c1:#e0b354;--c2:#e0b354;--c3:#e0b354"></i>
+      </div>
+      <div class="foot"><span class="live">Alpe d'Huez, cet hiver</span><a class="cta" href="#">Devis sous 48 h</a></div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

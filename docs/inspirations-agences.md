@@ -58,3 +58,8 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
 - 2026-12-11 — Robin élargit les cibles : création de contenu pour tous les établissements et
   expériences (restaurants, bars, hôtels, gîtes, bien-être, activités, tourisme). Refonte de
   l'accueil lancée avec la méthode scrollcraft (interview d'abord).
+- 2026-12-11 — Retour de Robin sur l'accueil en chapitres : il aime les cadres façon viseur (les
+  coins) autour des photos et les couleurs ; il n'aime pas le viseur piloté par le scroll (à retirer) ;
+  la première page est à refaire complètement, plus épurée et stylisée, avec moins de texte.
+  Quatre propositions de hero préparées dans `public/previews/heros.html` (A Plein cadre, B Triptyque,
+  C Cuir, D Nuancier), capture `docs/inspirations-agences/heros-propositions.jpg`. En attente de son choix.
