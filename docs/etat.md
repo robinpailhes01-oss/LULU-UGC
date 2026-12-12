@@ -15,6 +15,9 @@
 - Barre en verre en bas : sur l'accueil, elle affiche le chapitre en cours (`components/accueil/GlassFolio.tsx`) ; ailleurs, les raccourcis.
 - Styles : `app/june-v5.css` (thème cuir) et `app/june-v6.css` (chapitres, viseur).
 
+- Portfolio `/realisations` (2026-12-12) : 21 clients tirés de l'Instagram @junecontentstudio, filtres par secteur, vidéos en extraits muets. Les textes de chaque client sont repris des légendes Instagram, à relire par Ludivine.
+- Propositions de première page : `public/previews/heros.html` (A à D), en attente du choix de Robin.
+
 ## À faire / en attente
 - Logo en bonne qualité (PNG ou SVG) : le logo du site est encore écrit en texte.
 - Supabase n'est pas branché : sans lui, l'envoi du devis ouvre un email prérempli vers junecontentstudio@gmail.com.

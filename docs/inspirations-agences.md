@@ -63,3 +63,10 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
   la première page est à refaire complètement, plus épurée et stylisée, avec moins de texte.
   Quatre propositions de hero préparées dans `public/previews/heros.html` (A Plein cadre, B Triptyque,
   C Cuir, D Nuancier), capture `docs/inspirations-agences/heros-propositions.jpg`. En attente de son choix.
+- 2026-12-12 — Robin demande un vrai portfolio à partir de l'Instagram @junecontentstudio.
+  74 publications récupérées (Apify) ; 48 posts clients gardés et triés en 21 clients et 6 secteurs
+  (restaurants & bars, hôtels & hébergements, bien-être, expériences, boutiques & marques, destination) ;
+  les posts « studio » (présentation, conseils) sont écartés. Page `/realisations` refaite
+  (`components/portfolio/PortfolioIG.tsx`, données `lib/portfolio.json`, fichiers `public/portfolio/`).
+  Les vidéos sont des extraits de 14 s sans son, le lien mène au post complet. Un post Harmonie Yacht
+  (soirée en amoureux, DUQ05HrjEMs) n'a pas pu être téléchargé.
