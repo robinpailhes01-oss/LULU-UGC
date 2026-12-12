@@ -78,3 +78,5 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
 - 2026-12-12 — Robin remplace l'écran C (Cuir) par un aperçu du portfolio avec un bouton « Voir plus »,
   et laisse le choix pour l'écran D (fond clair) : retiré. Accueil : A Plein cadre, B Triptyque,
   aperçu du portfolio (6 travaux, `components/accueil/ApercuPortfolio.tsx`), devis.
+
+- 2026-12-12 — Analyse magazine livrée (`docs/analyse-structure-magazine.md` + planche). Structure « June, le numéro » proposée, en attente de l’OK de Robin avant de refaire les pages.

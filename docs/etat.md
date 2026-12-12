@@ -17,3 +17,6 @@
 - Les vidéos ne sont pas encore déposées. Pour le viseur : une vidéo par univers dans `public/video/univers/` (mp4 sans son), puis renseigner `video` dans `lib/univers.ts`. Les photos actuelles des restaurants, gîtes et yacht sont petites (captures Instagram, ~390 px de large) : un peu floues en grand. Les cartes : les cartes montrent l'image et renvoient vers Instagram.
 - La page `/contact` garde l'ancien formulaire (le bouton du site mène au devis de l'accueil).
 - Les vues Instagram affichées sur les cartes sont celles lues sur les captures, à confirmer.
+
+## Analyse magazine (2026-12-12)
+- `docs/analyse-structure-magazine.md` + `docs/inspirations-agences/planche-magazine.jpg` : structure en 5 rubriques proposée, rien de reconstruit tant que Robin n’a pas validé.
