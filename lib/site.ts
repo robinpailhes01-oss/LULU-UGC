@@ -33,19 +33,16 @@ export const VIDEO = {
 
 /** Menu : libellé, lien. Les ancres pointent vers l'accueil. */
 export const NAV = [
-  ["Réalisations", "/#photos"],
-  ["Votre univers", "/#univers"],
+  ["Réalisations", "/realisations"],
   ["L'offre", "/offre"],
-  ["À propos", "/#apropos"],
   ["Contact", "/contact"],
 ] as const;
 
-/** Barre en verre en bas d'écran : raccourcis vers les sections de l'accueil. */
+/** Barre en verre en bas d'écran. */
 export const BARRE = [
-  ["Photos", "/#photos"],
-  ["UGC", "/#ugc"],
-  ["Reels", "/#reels"],
-  ["Univers", "/#univers"],
+  ["Portfolio", "/realisations"],
+  ["L'offre", "/offre"],
+  ["Contact", "/contact"],
 ] as const;
 export const NAV_MOBILE = NAV;
 

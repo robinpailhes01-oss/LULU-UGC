@@ -70,3 +70,8 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
   (`components/portfolio/PortfolioIG.tsx`, données `lib/portfolio.json`, fichiers `public/portfolio/`).
   Les vidéos sont des extraits de 14 s sans son, le lien mène au post complet. Un post Harmonie Yacht
   (soirée en amoureux, DUQ05HrjEMs) n'a pas pu être téléchargé.
+- 2026-12-12 — Robin valide la page Réalisations (« parfait ») et choisit pour l'accueil les 4 écrans
+  des propositions à la suite (A Plein cadre, B Triptyque, C Cuir, D Nuancier), « même si on va
+  l'améliorer ». Appliqué : `components/accueil/Ecrans.tsx` + `app/june-home.css`, puis le devis.
+  Retirés de l'accueil : la page de titre en chapitres, le viseur piloté par le scroll (supprimé),
+  Ludivine, le travail, l'offre. Menu et barre en verre pointent vers Réalisations, L'offre, Contact.
