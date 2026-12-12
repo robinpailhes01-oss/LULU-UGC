@@ -75,3 +75,6 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
   l'améliorer ». Appliqué : `components/accueil/Ecrans.tsx` + `app/june-home.css`, puis le devis.
   Retirés de l'accueil : la page de titre en chapitres, le viseur piloté par le scroll (supprimé),
   Ludivine, le travail, l'offre. Menu et barre en verre pointent vers Réalisations, L'offre, Contact.
+- 2026-12-12 — Robin remplace l'écran C (Cuir) par un aperçu du portfolio avec un bouton « Voir plus »,
+  et laisse le choix pour l'écran D (fond clair) : retiré. Accueil : A Plein cadre, B Triptyque,
+  aperçu du portfolio (6 travaux, `components/accueil/ApercuPortfolio.tsx`), devis.
