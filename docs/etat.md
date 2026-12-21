@@ -20,3 +20,6 @@
 
 ## Analyse magazine (2026-12-12)
 - `docs/analyse-structure-magazine.md` + `docs/inspirations-agences/planche-magazine.jpg` : structure en 5 rubriques proposée, rien de reconstruit tant que Robin n’a pas validé.
+
+## Accueil (2026-12-21)
+Hero « Tirages sur cuir » (`components/accueil/HeroTirages.tsx`, fond `public/accueil/cuir.jpg`, pince `pince-laiton.png`, générés avec Higgsfield) → « Index des réalisations » (`IndexClients.tsx`, photo qui suit la souris) → aperçu portfolio vidéo → devis. `Ecrans.tsx` supprimé.

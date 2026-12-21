@@ -83,3 +83,4 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
 
 - 2026-12-21 — Robin demande 3 maquettes de hero (Higgsfield, Nano Banana 3) : A couverture, B planche contact, C sommaire cuir → `docs/maquettes-hero/`. En attente de son choix.
 - 2026-12-21 — Robin demande 3 autres maquettes : D index, E cinéma, F tirages sur cuir → `docs/maquettes-hero/`.
+- 2026-12-21 — Robin valide : hero = F « Tirages sur cuir », sommaire juste dessous = D « Index des réalisations ». Raison : la matière cuir + les vraies photos, puis les clients comme références. L'ancien écran A/B est retiré ; l'aperçu portfolio vidéo et le devis restent après.
