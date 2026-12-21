@@ -82,3 +82,4 @@ Ouverture en mosaïque de photos (Bartholomew) + titre éditorial avec un mot en
 - 2026-12-12 — Analyse magazine livrée (`docs/analyse-structure-magazine.md` + planche). Structure « June, le numéro » proposée, en attente de l’OK de Robin avant de refaire les pages.
 
 - 2026-12-21 — Robin demande 3 maquettes de hero (Higgsfield, Nano Banana 3) : A couverture, B planche contact, C sommaire cuir → `docs/maquettes-hero/`. En attente de son choix.
+- 2026-12-21 — Robin demande 3 autres maquettes : D index, E cinéma, F tirages sur cuir → `docs/maquettes-hero/`.
